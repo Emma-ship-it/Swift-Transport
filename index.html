@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>SwiftTransport Dashboard</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="app">
+            <aside id="sidebar">
+                <div class="brand">🚌 <span>SwiftTransport<small>Booking System</small></span></div>
+                <nav id="nav"></nav>
+                <div class="sidefoot">Your transport command centre</div>
+            </aside>
+            <main>
+                <header>
+                    <button id="menu" class="icon" aria-label="Toggle menu">☰</button>
+                    <input id="search" placeholder="Search trips, bookings, or customers..." aria-label="Search">
+                    <button id="notifications" class="icon" aria-label="Notifications">🔔</button>
+                    <button id="theme" class="icon" aria-label="Toggle dark mode">☀</button>
+                    <div class="profile">👤 <span>John Doe<small>Admin</small></span></div>
+                </header>
+                <div id="content"></div>
+            </main>
+        </div>
+        <div id="toast" role="status" aria-live="polite"></div>
+        <script src="script.js"></script>
+    </body>
+</html>

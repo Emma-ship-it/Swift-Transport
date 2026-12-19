@@ -1,0 +1,22 @@
+{
+  "name": "swifttransport-frontend",
+  "version": "1.0.0",
+  "description": "An interstate booking app",
+  "license": "ISC",
+  "author": "Emmanuel",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "hpp": "^0.2.3",
+    "mongoose": "^9.13.6",
+    "xss": "^1.0.17"
+  }
+}
