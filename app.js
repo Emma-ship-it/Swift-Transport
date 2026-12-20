@@ -8,6 +8,9 @@ const mongoose = require('mongoose')
 const dotenv = require('dotenv')
 const xss = require('xss')
 const mongoSanitize = require('express-mongo-sanitize')
+const tripRoutes = require('./routes/tripRoutes');
+const bookingRoutes = require('./routes/bookingRoutes');
+const userRoutes = require('./routes/userRoutes')
 app.use(hpp())
 app.use(helmet())
 app.use(cors())
@@ -22,10 +25,11 @@ app.all('*',(req,res,next)=>{
         message:`Can't find ${req.originalUrl} on this server`
     })
 })
-app.get('/', (req, res) => {
-  res.send('Hello, World!')
-})
+app.use(express.json())
 
+app.use('/api/v1/trips', tripRoutes);
+app.use('/api/v1/bookings', bookingRoutes);
+app.use('/api/v1/users', userRoutes);
 app.listen(3000, () => {
   console.log('Server is running on port 3000')
 })
